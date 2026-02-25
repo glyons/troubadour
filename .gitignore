@@ -34,7 +34,6 @@ pnpm-debug.log*
 *.sw?
 
 # Capacitor
-/app/dist
 /app/ios
 /app/android
 
