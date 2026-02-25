@@ -7,7 +7,6 @@ venv/
 ENV/
 .pdf
 # Production
-/app/dist
 /app/build
 
 # Misc
@@ -43,7 +42,7 @@ pnpm-debug.log*
 
 # Documentation
 # (Keep docs/archive for organization, but archive old docs there)
-# docs/archive/      <- Uncomment to exclude archived docs from version control
+docs/archive/      <- Uncomment to exclude archived docs from version control
 
 # OS specific
 Thumbs.db
