@@ -1,0 +1,22 @@
+{
+  "appId": "com.troubadour.app",
+  "appName": "Troubadour",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "preferredContentMode": "mobile"
+  },
+  "android": {
+    "targetSdkVersion": 33,
+    "minSdkVersion": 21
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}
